@@ -1,23 +1,218 @@
 {% extends "base.html" %}
 
 {% block content %}
-  <!-- TODO: your page title and description -->
-  <h1>🚀 My Project</h1>
-  <p>TODO: say in one sentence what your website does.</p>
 
-  <!-- A form: name="item" is what Flask reads with request.form.get("item") -->
-  <form action="{{ url_for('add') }}" method="post">
-    <input type="text" name="item" placeholder="Type something" required>
-    <button type="submit">Add</button>
-  </form>
+<!-- HOME SECTION -->
 
-  <!-- Show the list (a Python loop inside HTML) -->
-  <h2>Items ({{ items|length }})</h2>
-  <ul>
-    {% for item in items %}
-      <li>{{ item }}</li>
-    {% else %}
-      <li>Nothing yet. Add something above!</li>
-    {% endfor %}
-  </ul>
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="tag">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>
+            Hi, I'm <span>Manikandan.</span>
+        </h1>
+
+        <h2>Robotics & Automation Engineer</h2>
+
+        <p class="intro">
+            Passionate about robotics, programming, embedded
+            systems and emerging technologies. I enjoy turning
+            innovative ideas into real-world solutions.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn">
+                Explore My Work
+            </a>
+
+            <a href="#contact" class="btn secondary">
+                Contact Me
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="circle">
+            <span>J</span>
+        </div>
+
+        <div class="floating-text">
+            BUILD. CREATE. INNOVATE.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="section" id="about">
+
+    <p class="tag">GET TO KNOW ME</p>
+
+    <h2>About <span>Me</span></h2>
+
+    <div class="about-content">
+
+        <p>
+            I'm Manikandan, a Robotics and Automation enthusiast
+            with a strong interest in technology, programming
+            and intelligent systems.
+
+            I enjoy learning new technologies, solving problems
+            and developing creative solutions.
+
+            My goal is to continuously improve my technical
+            knowledge and contribute to innovative projects.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section class="section" id="skills">
+
+    <p class="tag">MY TECHNICAL EXPERTISE</p>
+
+    <h2>My <span>Skills</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-icon">01</div>
+            <h3>Python</h3>
+            <p>Programming and logical problem solving.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">02</div>
+            <h3>Arduino</h3>
+            <p>Microcontrollers and embedded systems.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">03</div>
+            <h3>Robotics</h3>
+            <p>Automation and intelligent technologies.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">04</div>
+            <h3>HTML & CSS</h3>
+            <p>Web development and interface design.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section class="section" id="projects">
+
+    <p class="tag">WHAT I'VE BUILT</p>
+
+    <h2>Featured <span>Projects</span></h2>
+
+    <div class="cards">
+
+        <div class="card project-card">
+
+            <span class="project-number">PROJECT 01</span>
+
+            <h3>Robotics Project</h3>
+
+            <p>
+                Add your robotics project description here.
+            </p>
+
+        </div>
+
+        <div class="card project-card">
+
+            <span class="project-number">PROJECT 02</span>
+
+            <h3>Arduino Project</h3>
+
+            <p>
+                Add your Arduino project description here.
+            </p>
+
+        </div>
+
+        <div class="card project-card">
+
+            <span class="project-number">PROJECT 03</span>
+
+            <h3>Python Project</h3>
+
+            <p>
+                Add your Python project description here.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+<section class="section" id="education">
+
+    <p class="tag">MY ACADEMIC BACKGROUND</p>
+
+    <h2>My <span>Education</span></h2>
+
+    <div class="education-card">
+
+        <p class="project-number">DEGREE</p>
+
+        <h3>B.E. Robotics and Automation</h3>
+
+        <p>
+            Focused on robotics, automation,
+            programming and engineering technologies.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="section contact-section" id="contact">
+
+    <p class="tag">LET'S CONNECT</p>
+
+    <h2>Let's Build Something <span>Amazing.</span></h2>
+
+    <p>
+        Have an opportunity or an interesting idea?
+        Feel free to get in touch.
+    </p>
+
+    <a href="mailto:manim38809@gmail.com" class="btn">
+        Get In Touch
+    </a>
+
+    <div class="email">
+        manim38809@gmail.com
+    </div>
+
+</section>
+
 {% endblock %}
